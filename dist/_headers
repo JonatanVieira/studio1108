@@ -6,3 +6,7 @@
 /game/builds/Vialchemy-1-1-1-Web-20261016-163728-chunks4m-native-br-v1/*.bin.br
   Content-Encoding: br
   Content-Type: application/octet-stream
+
+/game/builds/Vialchemy-2-1-0-Web-20261214-191751-chunks4m-native-br-v2/*.bin.br
+  Content-Encoding: br
+  Content-Type: application/octet-stream
