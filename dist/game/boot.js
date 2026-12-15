@@ -53,7 +53,7 @@ async function boot(){
     await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=safeUrl(build.files.loader.url);script.onload=resolve;script.onerror=reject;document.body.append(script);});
     const instance=await createUnityInstance(canvas,config,value=>{progress.value=.65+value*.35;});
     if(location.hostname==='127.0.0.1'||location.hostname==='localhost')console.info('Vialchemy load metrics '+JSON.stringify({build:build.build,native:delivery.native,downloadMs:Math.round(downloadedAt-started),startupMs:Math.round(performance.now()-started),cachedBytes:binaries.cachedBytes,fetchedFileBytes:binaries.networkBytes}));
-    loading.hidden=true;canvas.focus();
+    loading.hidden=true;canvas.focus(); window.vialchemyDiagnosticReady?.(instance);
     window.removeEventListener('pagehide',cancelDownload);
     // Release temporary binary copies once Unity has loaded them.
     objectUrls.splice(0).forEach(url=>URL.revokeObjectURL(url));
