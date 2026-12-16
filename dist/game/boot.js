@@ -54,6 +54,11 @@ async function boot(){
     const instance=await createUnityInstance(canvas,config,value=>{progress.value=.65+value*.35;});
     if(location.hostname==='127.0.0.1'||location.hostname==='localhost')console.info('Vialchemy load metrics '+JSON.stringify({build:build.build,native:delivery.native,downloadMs:Math.round(downloadedAt-started),startupMs:Math.round(performance.now()-started),cachedBytes:binaries.cachedBytes,fetchedFileBytes:binaries.networkBytes}));
     loading.hidden=true;canvas.focus();
+    // Preview only: open one special stage without unlocking or touching the production save.
+    const sample = new URLSearchParams(location.search).get('fase');
+    if (['20','25','40','60'].includes(sample)) {
+      window.setTimeout(()=>instance.SendMessage('Vialchemy Game','BeginLevelLoad',Number(sample)-1),850);
+    }
     window.removeEventListener('pagehide',cancelDownload);
     // Release temporary binary copies once Unity has loaded them.
     objectUrls.splice(0).forEach(url=>URL.revokeObjectURL(url));
