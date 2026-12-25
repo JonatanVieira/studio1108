@@ -1,99 +1,104 @@
 {
-  "version": "2.1.17",
-  "build": "Vialchemy-2-1-17-Web-20261224-233903-chunks4m",
+  "version": "2.1.18",
+  "build": "Vialchemy-2-1-18-Web-20261225-000433-chunks4m",
   "files": {
     "loader": {
-      "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.loader.js",
+      "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.loader.js",
       "bytes": 117365
     },
     "data": {
-      "bytes": 24692481,
+      "bytes": 25262856,
       "parts": [
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.data.unityweb.part-000",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-000",
           "bytes": 4194304,
-          "sha256": "24059780aac77426765c5932b65e128a5c54fc5f68821c1b128ede5b29ecf213"
+          "sha256": "0090e8669c4505111375035cf30177813e6e3b8567c53fe2337cd729365c19e8"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.data.unityweb.part-001",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-001",
           "bytes": 4194304,
-          "sha256": "b3af23652db59a3b002eec87a9f4840b37faff0685717cc231122d4de056ff12"
+          "sha256": "4a7496a981f8876c8fc442346db1b7a96e28affda2aa7121e9642a4ad6b1efcc"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.data.unityweb.part-002",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-002",
           "bytes": 4194304,
-          "sha256": "c5be851fa2cff2bc2657101b447f672457f6de94ee9f5f65e1a7e86686fbaeb9"
+          "sha256": "e06fd69829074256b349285022424731d2d9e6a5ce492f2cad3daf11603e0e05"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.data.unityweb.part-003",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-003",
           "bytes": 4194304,
-          "sha256": "0ffedc4746b030e2fddb7e1ccd4d18c30f434fdfd1e9e9cefbc6deaba277267c"
+          "sha256": "690d11456977c7dc68c1e4a777be4973e41e1766fdf51e21cd059cc0050cc1c9"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.data.unityweb.part-004",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-004",
           "bytes": 4194304,
-          "sha256": "305497be1dd0d325dd6a74f0b63744a721dd695307c412a31eedcb723be39fa8"
+          "sha256": "08d94f12e5327fe861e9150f9b82c8f0de3ef29cf205d44bf80d3c9647eab6d7"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.data.unityweb.part-005",
-          "bytes": 3720961,
-          "sha256": "1b378f6e176c355353d123390492c64419244097d1f82c69dee8b95c42a226ac"
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-005",
+          "bytes": 4194304,
+          "sha256": "95e8d20231f66c6e9be811cba74716cadee43ea903067bd7fc8357bb710da87a"
+        },
+        {
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.data.unityweb.part-006",
+          "bytes": 97032,
+          "sha256": "b727a2a85c5d82bf4e3bbea7b8f241c7b0a2d4b63ee2ea00cb23bcdd08582961"
         }
       ]
     },
     "framework": {
-      "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.framework.js.unityweb",
+      "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.framework.js.unityweb",
       "bytes": 76806
     },
     "code": {
-      "bytes": 8415772,
+      "bytes": 8410614,
       "parts": [
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.wasm.unityweb.part-000",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.wasm.unityweb.part-000",
           "bytes": 4194304,
-          "sha256": "90487dc97a1afb4ab8e9b7bd5c9553f0b9de7e6ad5e9c956e519856e85f12db1"
+          "sha256": "c7b143da41236968109ba4fa965cdce621972ea3333fb6cfb4d0ac737ad6dd1f"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.wasm.unityweb.part-001",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.wasm.unityweb.part-001",
           "bytes": 4194304,
-          "sha256": "cd60bdbc1cd50af741d1de65f5a38a58be036d3fc290263d55706ade90792c55"
+          "sha256": "ef0e89b9b5c35fe3d2e2d97c4848adcb3476aaf70abb4e384b8850037fc1ffad"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.wasm.unityweb.part-002",
-          "bytes": 27164,
-          "sha256": "b0583f0c2a49e41bab630aa57a1101e14d1325892d647bf82fee80d70f56ec70"
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.wasm.unityweb.part-002",
+          "bytes": 22006,
+          "sha256": "55cf5ccbb7705babc204e966912c64bc3219b917d6b6a84432535e047aa98167"
         }
       ]
     }
   },
-  "totalBytes": 33302424,
+  "totalBytes": 33867641,
   "streamingAssetsUrl": "/game/StreamingAssets",
-  "deliveryRevision": "Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2",
+  "deliveryRevision": "Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2",
   "nativeFiles": {
     "loader": {
-      "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m/Vialchemy-2.1.17-Web-20261224-233903.loader.js",
+      "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m/Vialchemy-2.1.18-Web-20261225-000433.loader.js",
       "bytes": 117365
     },
     "data": {
-      "bytes": 24655542,
-      "decodedBytes": 41327567,
+      "bytes": 25238696,
+      "decodedBytes": 41901160,
       "cache": true,
       "parts": [
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/data-000.bin.br",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/data-000.bin.br",
           "encoding": "br",
-          "bytes": 14956700,
-          "sha256": "f2879648ca1a51b2e09dd7fb83c98ac2b72427987df5e39bf63522b0790d1769",
+          "bytes": 14965733,
+          "sha256": "6070a3c6b73e10848c143835cb3816f77636bcfecde2830f4952ba30f26ff7c9",
           "decodedBytes": 20971520,
-          "decodedSha256": "d13e8b8bacc6291371fbaf1b82f7e529a6bf642fedd885b2ec8c51df45cdecf8"
+          "decodedSha256": "63be123634b362570360000eaf221442a440cb18d8aecc69ed8fdfd0e6e139ce"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/data-001.bin.br",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/data-001.bin.br",
           "encoding": "br",
-          "bytes": 9698842,
-          "sha256": "c1be31ad28c5d4415d978df8c52d60de3a8262ff9a96e0add7b23e5c4aa946ba",
-          "decodedBytes": 20356047,
-          "decodedSha256": "ebae00cef4a5d3d3d6fb56850ebddc1d50af25cd7181cea11ceb7d692b8b0134"
+          "bytes": 10272963,
+          "sha256": "6e4d8e25fbdc827b1e6337ea29bbdfa2c14e2797337196131261bae1fa84ec56",
+          "decodedBytes": 20929640,
+          "decodedSha256": "ae123b2613394be37a3477dce3a951e9b556678d0039ffa889c8b6706b7ec928"
         }
       ]
     },
@@ -103,7 +108,7 @@
       "cache": false,
       "parts": [
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/framework-000.bin.br",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/framework-000.bin.br",
           "encoding": "br",
           "bytes": 76725,
           "sha256": "f1267c99fd60db3da6cd4cc1f116087bd349901b6a3f4c3326b0cb635dbff184",
@@ -113,41 +118,41 @@
       ]
     },
     "code": {
-      "bytes": 8415233,
-      "decodedBytes": 47739143,
+      "bytes": 8417708,
+      "decodedBytes": 47738448,
       "cache": false,
       "parts": [
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/code-000.bin.br",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/code-000.bin.br",
           "encoding": "br",
-          "bytes": 2819530,
-          "sha256": "c643781868d776f82c961b2adb9191992ecece77c7f7c797c2f232e19a26edf5",
+          "bytes": 2820274,
+          "sha256": "d2dc95631611cc6d4dd339ac4b0633dec378e904a93974925cb967e99f07c699",
           "decodedBytes": 20971520,
-          "decodedSha256": "a540cd1f0bf65cefc1f3273722aa815f4b03b79505d79d8b2c1ef4575e5350da"
+          "decodedSha256": "a98f7633ea79ebe3cff3b9e081a1a8d5a1b850c0cc2ae541015605f0484a4c15"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/code-001.bin.br",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/code-001.bin.br",
           "encoding": "br",
-          "bytes": 4447794,
-          "sha256": "b8fbe0008488a84c601a8683a7923a2c8e37c90951a8b29a3e856bb29007d384",
+          "bytes": 4445616,
+          "sha256": "a8d919bc25e318f48b63d35458a1cf2e46a38527a29b0e06075cf77543b85c1f",
           "decodedBytes": 20971520,
-          "decodedSha256": "83180173622b01eceb9d620c26e70c5fbe2096c6bed686e894582e41625c758e"
+          "decodedSha256": "8979e2ba74b6d8621552a2a30d6d4df4733700d936f3c8d95339dfa723160fad"
         },
         {
-          "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/code-002.bin.br",
+          "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/code-002.bin.br",
           "encoding": "br",
-          "bytes": 1147909,
-          "sha256": "eee6d91b27f1ec413b2ce7b0f1408737b7d8ff71457dca6d40619428b42475f4",
-          "decodedBytes": 5796103,
-          "decodedSha256": "22a1a380c227d8271ea3cb3c4bc0d941d87a782100cf3c9e82bbdb04d1e6990c"
+          "bytes": 1151818,
+          "sha256": "0f44d479223dbac8d0169edaa12d319ebe114d8544b54382dbde74da225c4599",
+          "decodedBytes": 5795408,
+          "decodedSha256": "84e7394f0d99047402b7a0393a4494617cf964c311b0cdab3af545f54927d778"
         }
       ]
     }
   },
   "nativeProbe": {
-    "url": "/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/probe.bin.br",
+    "url": "/game/builds/Vialchemy-2-1-18-Web-20261225-000433-chunks4m-native-br-v2/probe.bin.br",
     "bytes": 21,
     "sha256": "3aaba15b93bef645c93769f5ee26be0f7c24344d12743764f5f6fe9b4bcfc7d7"
   },
-  "nativeTotalBytes": 33264890
+  "nativeTotalBytes": 33850519
 }
