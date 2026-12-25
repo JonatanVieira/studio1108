@@ -22,3 +22,7 @@
 /game/builds/Vialchemy-2-1-3-Web-20261215-000652-chunks4m-native-br-v2/*.bin.br
   Content-Encoding: br
   Content-Type: application/octet-stream
+
+/game/builds/Vialchemy-2-1-17-Web-20261224-233903-chunks4m-native-br-v2/*.bin.br
+  Content-Encoding: br
+  Content-Type: application/octet-stream

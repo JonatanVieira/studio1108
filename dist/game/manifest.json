@@ -1,7 +1,7 @@
 {
   "ready": true,
   "entry": "/game/",
-  "version": "2.1.0",
-  "downloadMB": 32,
-  "build": "Vialchemy-2-1-0-Web-20261214-191751-chunks4m"
+  "version": "2.1.17",
+  "downloadMB": 34,
+  "build": "Vialchemy-2-1-17-Web-20261224-233903-chunks4m"
 }
